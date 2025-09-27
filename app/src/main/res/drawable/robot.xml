@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+  <path
+      android:pathData="M16,22.667C21.155,22.667 25.333,18.488 25.333,13.333C25.333,8.179 21.155,4 16,4C10.845,4 6.667,8.179 6.667,13.333C6.667,18.488 10.845,22.667 16,22.667Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M16,17.333C18.945,17.333 21.333,15.542 21.333,13.333C21.333,11.124 18.945,9.333 16,9.333C13.054,9.333 10.667,11.124 10.667,13.333C10.667,15.542 13.054,17.333 16,17.333Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M6.667,17.333C4.458,17.333 2.667,15.542 2.667,13.333C2.667,11.124 2.667,9.333 6.667,9.333"
+      android:strokeLineJoin="round"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M25.333,17.333C27.542,17.333 29.333,15.542 29.333,13.333C29.333,11.124 29.333,9.333 25.333,9.333"
+      android:strokeLineJoin="round"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M27.333,9.333V4"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M24,28C24.736,28 25.333,27.403 25.333,26.667C25.333,24.458 23.543,22.667 21.333,22.667H10.667C8.458,22.667 6.667,24.458 6.667,26.667C6.667,27.403 7.264,28 8,28H24Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#141B34"
+      android:strokeLineCap="round"/>
+</vector>
